@@ -1,1 +1,0 @@
-![](https://skr.sh/sBEgXE67ZLB?a)

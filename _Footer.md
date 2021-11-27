@@ -1,0 +1,1 @@
+![](https://skr.sh/i/241021/rR5zDnxX.jpg?download=1&name=Скриншот%2024-10-2021%2016:03:32.jpg)
